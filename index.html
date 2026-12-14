@@ -48,7 +48,7 @@ nav a:hover,nav a:focus-visible{background:#f9ebcf}
 <rect x="231" y="78" width="157" height="204" rx="32" fill="#d1b786"/><rect x="237" y="84" width="145" height="192" rx="29" fill="url(#dip)"/>
 <path d="M254 188Q280 241 335 218T338 129Q277 91 267 156T330 183Q341 156 309 158" fill="none" stroke="#ff9860" stroke-width="6" opacity=".62" stroke-linecap="round"/>
 <path d="M297 184Q261 175 277 144Q309 151 297 184M300 184Q303 141 332 148Q340 181 300 184" fill="#527531"/></g>
-<g fill="#173d32" font-size="15" text-anchor="middle" font-weight="700"><path d="M101 45V93M327 292V261" stroke="#173d32" stroke-width="2"/><circle cx="101" cy="93" r="5"/><circle cx="327" cy="261" r="5"/><rect x="59" y="12" width="84" height="34" rx="17"/><rect x="275" y="290" width="104" height="34" rx="17"/><text x="101" y="35" fill="white">1 · Nem</text><text x="327" y="312" fill="white">2 · Oksijen</text></g></svg></section>
+<g fill="#173d32" font-size="15" text-anchor="middle" font-weight="700"><path d="M101 45V93M327 292V261" stroke="#173d32" stroke-width="2"/><circle cx="101" cy="93" r="5"/><circle cx="327" cy="261" r="5"/><rect x="39" y="12" width="124" height="34" rx="17"/><rect x="275" y="290" width="104" height="34" rx="17"/><text x="101" y="35" fill="white">1 · Nem</text><text x="327" y="312" fill="white">2 · Oksijen</text></g></svg></section>
 <section id="video" aria-labelledby="film-title"><small class="tag">SPOONCH / 22 saniye</small>
 <h2 id="film-title">Paketten geri dönüşüme</h2>
 <video controls playsinline preload="metadata" poster="spoonch.jpg" aria-label="SPOONCH kaşık kraker ve dip sos tanıtım filmi"><source src="SPOONCH.mp4" type="video/mp4"></video>
@@ -66,4 +66,189 @@ nav a:hover,nav a:focus-visible{background:#f9ebcf}
 <details><summary>Neden iki ayrı hazne var?</summary><p>Hazneler birbirinden bağımsız kapatılır. Böylece sostaki nemin krakere geçmesini ve krakerin yumuşamasını önlemeyi amaçlıyoruz.</p></details>
 <details><summary>Sos haznesinde azot ne işe yarıyor?</summary><p>Dolum sırasında azot kullanarak haznedeki oksijeni azaltmayı ve yağın oksidasyonunu yavaşlatmayı hedefliyoruz. Azot gıdayı steril hâle getirmez.</p></details>
 <details><summary>Pakette neler var?</summary><p>50 g kaşık kraker ve 30 g domatesli dip sos. Krakerde filizlendirilmiş karabuğday unu, kırmızı mercimek unu ve kabak çekirdeği var. Sos, domates salçası, domates posası tozu, zeytinyağı ve fesleğen içeriyor. Tam içerik ve alerjen bilgisi için ürün etiketini kontrol et.</p></details></section>
-</main><footer>Gıda mühendisliği · Öğrenci projesi<a href="#top">Başa dön ↑</a></footer></html>
+</main><footer>Gıda mühendisliği · Öğrenci projesi<a href="#top">Başa dön ↑</a></footer><style>
+#langSwitch{
+ display:flex;
+ gap:4px;
+ background:#ebe5d5;
+ padding:4px;
+ border-radius:30px;
+ flex-shrink:0;
+}
+#langSwitch button{
+ background:transparent;
+ color:#173d32;
+ padding:8px 13px;
+ border-radius:24px;
+ font-size:14px;
+ font-weight:750;
+ transition:background .2s,color .2s;
+ cursor:pointer;
+}
+#langSwitch button[aria-pressed="true"]{
+ background:#173d32;
+ color:white;
+}
+#top{gap:12px}
+@media(max-width:550px){
+ #top>a{display:none}
+ #top strong{font-size:24px}
+}
+html[lang="en"] h1{
+ font-size:clamp(40px,5vw,61px);
+}
+</style>
+
+<script>
+(function(){
+const english = [
+"SPOONCH | Smart Label Guide",
+"SPOONCH",
+"After opening",
+"Spoon-shaped crackers and tomato dip",
+"Smart Label",
+"Guide",
+"Watch the video",
+"01",
+"What does the humidity indicator show?",
+"02",
+"What does the oxygen indicator show?",
+"03",
+"How should I store the snack after opening?",
+"04",
+"How soon should I eat it?",
+"1 Humidity",
+"2 Oxygen",
+"SPOONCH / 22 seconds",
+"From snack time to recycling",
+"Scoop up the tomato dip with a cracker. After eating, remove the paper sleeve from the empty plastic tray and keep the foil lid separate. Check your local recycling rules.",
+"Open video separately",
+" · ",
+"Explore the indicators",
+"Before opening the pack",
+"How do I read the indicators?",
+"01 / Cracker compartment",
+"Humidity indicator",
+"This indicator monitors the relative humidity inside the cracker compartment. Higher humidity may soften the crackers and make them easier to break.",
+"It cannot measure the water content of the crackers directly.",
+"02 / Dip compartment",
+"Oxygen indicator",
+"This indicator monitors the oxygen level inside the dip compartment. Higher oxygen levels may increase the risk of changes in the taste and smell of olive oil.",
+"It cannot measure oil oxidation directly or detect harmful microorganisms.",
+"Compare each indicator with its own colour chart before opening the pack.",
+" If either indicator shows a warning colour, do not eat the product. A normal colour alone cannot guarantee food safety. The colour limits of this prototype still need validation.",
+"How to enjoy SPOONCH",
+"You can eat the spoon, too.",
+"Check the date, storage instructions and seals of both compartments. Do not eat the product if the packaging is damaged, swollen or leaking.",
+"Open the pack on a flat surface. Keep the indicators away from the food. ",
+"Do not eat the indicators.",
+"Hold the cracker by its handle and scoop up the tomato dip. Enjoy the entire serving immediately after opening.",
+"03 / Storage after opening",
+"Already opened the pack?",
+"This pack contains one serving. Keep the crackers and dip separate until serving. Do not save leftover dip or dipped crackers for later.",
+"04 / Consumption time",
+"Consume immediately after opening.",
+"We have not yet confirmed how long the product remains safe in the refrigerator after opening. Always check the date and storage instructions on the packaging.",
+"Physical label and digital guide",
+"Frequently asked questions",
+"Where should I store an unopened pack?",
+"Follow the storage temperature and instructions on the packaging. Protect the product from direct sunlight and heat. The shelf life of this prototype at room temperature still needs validation.",
+"Why are there two separate compartments?",
+"We seal the two compartments separately to prevent moisture transfer from the dip and help the crackers stay crispy.",
+"Why do we use nitrogen in the dip compartment?",
+"Nitrogen reduces oxygen inside the compartment and helps slow down oil oxidation. Nitrogen does not sterilise food.",
+"What is inside the pack?",
+"Each pack contains 50 g of spoon-shaped crackers and 30 g of tomato dip. The crackers contain sprouted buckwheat flour, red lentil flour and pumpkin seeds. The dip contains tomato paste, tomato pomace powder, olive oil and basil. Check the product label for the complete ingredient list and allergen information.",
+"Food Engineering / Student Project",
+"Back to top"
+];
+
+const walker=document.createTreeWalker(
+ document.documentElement,
+ NodeFilter.SHOW_TEXT
+);
+
+const nodes=[];
+let node;
+
+while(node=walker.nextNode()){
+ if(!node.nodeValue.trim())continue;
+ if(node.parentElement.closest("script,style,noscript"))continue;
+ nodes.push(node);
+}
+
+const original=nodes.map(n=>n.nodeValue);
+
+if(nodes.length!==english.length){
+ console.error("Translation mismatch",nodes.length,english.length);
+ return;
+}
+
+const labels=[
+ [document.querySelector("nav"),
+ "Quick guide"],
+ [document.querySelector("svg"),
+ "Two-compartment package with humidity and oxygen indicators"],
+ [document.querySelector("video"),
+ "SPOONCH product introduction video"]
+];
+
+labels.forEach(item=>{
+ if(item[0])item.push(item[0].getAttribute("aria-label"));
+});
+
+const switcher=document.createElement("div");
+switcher.id="langSwitch";
+switcher.setAttribute("role","group");
+switcher.setAttribute("aria-label","Language / Dil");
+
+switcher.innerHTML=
+ '<button type="button" id="trBtn" lang="tr">TR</button>'+
+ '<button type="button" id="enBtn" lang="en">EN</button>';
+
+document.querySelector("#top").appendChild(switcher);
+
+const tr=document.getElementById("trBtn");
+const en=document.getElementById("enBtn");
+
+function setLanguage(lang,save){
+ const isEN=lang==="en";
+
+ document.documentElement.lang=lang;
+
+ nodes.forEach((n,i)=>{
+  n.nodeValue=isEN?english[i]:original[i];
+ });
+
+ labels.forEach(item=>{
+  if(item[0])item[0].setAttribute(
+   "aria-label",isEN?item[1]:item[2]
+  );
+ });
+
+ tr.setAttribute("aria-pressed",String(!isEN));
+ en.setAttribute("aria-pressed",String(isEN));
+
+ if(save){
+  try{
+   localStorage.setItem("spoonchLanguage",lang);
+  }catch(e){}
+ }
+}
+
+tr.onclick=()=>setLanguage("tr",true);
+en.onclick=()=>setLanguage("en",true);
+
+let preferred;
+try{
+ preferred=localStorage.getItem("spoonchLanguage");
+}catch(e){}
+
+if(preferred!=="tr"&&preferred!=="en"){
+ preferred=navigator.language.toLowerCase()
+ .startsWith("tr")?"tr":"en";
+}
+
+setLanguage(preferred,false);
+})();
+</script></html>
